@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T19:15:59.206Z",
+  "generatedAt": "2026-11-30T20:16:46.253Z",
   "noIcelandicItems": false,
   "summary": {
     "totalSources": 37,
@@ -73,7 +73,62 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.169Z"
+      "lastChecked": "2026-11-30T20:16:35.990Z"
+    },
+    {
+      "name": "Mbl Viðskipti",
+      "url": "https://www.mbl.is/feeds/vidskipti/",
+      "type": "rss",
+      "market": "Icelandic",
+      "focus": "icelandic-market",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 20,
+      "itemsAfterFilter": 1,
+      "itemsRejected": 19,
+      "rejectionReasons": {
+        "weak-market-relevance": 18,
+        "ai-not-marketing-related": 1
+      },
+      "rejectedItems": [
+        {
+          "title": "Skellt í lás hjá Cintamani",
+          "url": "https://www.mbl.is/vidskipti/frettir/2026/11/30/skellt_i_las_hja_cintamani/",
+          "score": 54,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": []
+        },
+        {
+          "title": "„Þetta er að gerast um allan heim“",
+          "url": "https://www.mbl.is/frettir/innlent/2026/11/30/thetta_er_ad_gerast_um_allan_heim/",
+          "score": 54,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": []
+        },
+        {
+          "title": "Hagnaður Orkuveitunnar dróst saman um 10,7%",
+          "url": "https://www.mbl.is/vidskipti/frettir/2026/11/30/hagnadur_orkuveitunnar_drost_saman_um_10_7_prosent/",
+          "score": 54,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": []
+        },
+        {
+          "title": "Annað Döðlufyrirtæki Daníels gjaldþrota",
+          "url": "https://www.mbl.is/vidskipti/frettir/2026/11/30/annad_dodlufyrirtaeki_daniels_gjaldthrota/",
+          "score": 54,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": []
+        },
+        {
+          "title": "Ný netárás í dag – allt er undir",
+          "url": "https://www.mbl.is/frettir/innlent/2026/11/30/ny_netaras_i_dag_allt_er_undir/",
+          "score": 54,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": []
+        }
+      ],
+      "errorMessage": "",
+      "lastChecked": "2026-11-30T20:16:36.007Z"
     },
     {
       "name": "VB",
@@ -89,62 +144,7 @@
       "rejectionReasons": {},
       "rejectedItems": [],
       "errorMessage": "HTML URL responded HTTP 403",
-      "lastChecked": "2026-11-23T19:15:47.180Z"
-    },
-    {
-      "name": "Mbl Viðskipti",
-      "url": "https://www.mbl.is/feeds/vidskipti/",
-      "type": "rss",
-      "market": "Icelandic",
-      "focus": "icelandic-market",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 20,
-      "itemsAfterFilter": 2,
-      "itemsRejected": 18,
-      "rejectionReasons": {
-        "weak-market-relevance": 17,
-        "blocked-keyword-or-topic": 1
-      },
-      "rejectedItems": [
-        {
-          "title": "Ásar og Heimar inn í úrvalsvísitöluna",
-          "url": "https://www.mbl.is/vidskipti/frettir/2026/11/23/asar_og_heimar_inn_i_urvalsvisitoluna/",
-          "score": 54,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
-        },
-        {
-          "title": "Boðar tillögur um hallalaus fjárlög á næstu dögum",
-          "url": "https://www.mbl.is/frettir/innlent/2026/11/23/bodar_tillogur_um_hallalaus_fjarlog_a_naestu_dogum/",
-          "score": 54,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
-        },
-        {
-          "title": "Hlutabréf Nvidia taka stökk",
-          "url": "https://www.mbl.is/vidskipti/frettir/2026/11/23/hlutabref_nvidia_taka_stokk/",
-          "score": 54,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
-        },
-        {
-          "title": "ÁTVR sendir nú vínið heim til viðskiptavina",
-          "url": "https://www.mbl.is/frettir/innlent/2026/11/23/atvr_sendir_nu_vinid_heim_til_vidskiptavina/",
-          "score": 54,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
-        },
-        {
-          "title": "Jensen Huang endurráðinn forstjóri",
-          "url": "https://www.mbl.is/vidskipti/frettir/2026/11/23/jensen_huang_endurradinn_forstjori/",
-          "score": 54,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
-        }
-      ],
-      "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.181Z"
+      "lastChecked": "2026-11-30T20:16:36.006Z"
     },
     {
       "name": "Pipar/TBWA",
@@ -166,7 +166,7 @@
         {
           "title": "Sjáðu framtíðina með okkur",
           "url": "https://pipar-tbwa.is/piparmedia/",
-          "score": 55,
+          "score": 59,
           "rejectionReason": "agency-case-signal-missing",
           "matchedKeywords": [
             "pipar",
@@ -199,7 +199,7 @@
         {
           "title": "Lesa nýjustu pistlana",
           "url": "https://pipar-tbwa.is/skastrik/",
-          "score": 59,
+          "score": 55,
           "rejectionReason": "agency-case-signal-missing",
           "matchedKeywords": [
             "pipar",
@@ -220,7 +220,57 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.182Z"
+      "lastChecked": "2026-11-30T20:16:36.008Z"
+    },
+    {
+      "name": "Hvíta húsið",
+      "url": "https://www.hvitahusid.is/",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "agency",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 5,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 5,
+      "rejectionReasons": {
+        "navigation-or-non-article-link": 5
+      },
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-11-30T20:16:36.010Z"
+    },
+    {
+      "name": "Icelandair",
+      "url": "https://www.icelandair.com/blog/",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "brand",
+      "status": "failed",
+      "httpStatus": 403,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "HTML URL responded HTTP 403",
+      "lastChecked": "2026-11-30T20:16:36.013Z"
+    },
+    {
+      "name": "Vísir Viðskipti",
+      "url": "https://www.visir.is/rss/section/vidskipti",
+      "type": "rss",
+      "market": "Icelandic",
+      "focus": "icelandic-market",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-11-30T20:16:36.007Z"
     },
     {
       "name": "Markaðsmál",
@@ -246,73 +296,7 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.169Z"
-    },
-    {
-      "name": "Icelandair",
-      "url": "https://www.icelandair.com/blog/",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "brand",
-      "status": "failed",
-      "httpStatus": 403,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
-      "errorMessage": "HTML URL responded HTTP 403",
-      "lastChecked": "2026-11-23T19:15:47.186Z"
-    },
-    {
-      "name": "Hvíta húsið",
-      "url": "https://www.hvitahusid.is/",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "agency",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 5,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 5,
-      "rejectionReasons": {
-        "navigation-or-non-article-link": 5
-      },
-      "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.183Z"
-    },
-    {
-      "name": "Cirkus",
-      "url": "https://cirkus.is/",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "agency",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
-      "errorMessage": "HTML fetched, but no article links matched; page may rely on JavaScript or unsupported selectors.",
-      "lastChecked": "2026-11-23T19:15:47.185Z"
-    },
-    {
-      "name": "Vísir Viðskipti",
-      "url": "https://www.visir.is/rss/section/vidskipti",
-      "type": "rss",
-      "market": "Icelandic",
-      "focus": "icelandic-market",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.182Z"
+      "lastChecked": "2026-11-30T20:16:35.991Z"
     },
     {
       "name": "Markaðsmál",
@@ -322,13 +306,13 @@
       "focus": "icelandic-market",
       "status": "success",
       "httpStatus": 200,
-      "itemsFound": 22,
+      "itemsFound": 20,
       "itemsAfterFilter": 0,
-      "itemsRejected": 22,
+      "itemsRejected": 20,
       "rejectionReasons": {
         "ai-not-marketing-related": 1,
         "weak-market-relevance": 2,
-        "duplicate-url": 15,
+        "duplicate-url": 13,
         "navigation-or-non-article-link": 4
       },
       "rejectedItems": [
@@ -357,7 +341,39 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.179Z"
+      "lastChecked": "2026-11-30T20:16:36.004Z"
+    },
+    {
+      "name": "Nova",
+      "url": "https://www.nova.is/frettir",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "brand",
+      "status": "failed",
+      "httpStatus": 404,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "HTML URL responded HTTP 404",
+      "lastChecked": "2026-11-30T20:16:36.014Z"
+    },
+    {
+      "name": "Bláa lónið",
+      "url": "https://www.bluelagoon.com/news",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "brand",
+      "status": "failed",
+      "httpStatus": 403,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "HTML URL responded HTTP 403",
+      "lastChecked": "2026-11-30T20:16:36.016Z"
     },
     {
       "name": "Síminn",
@@ -380,7 +396,7 @@
         {
           "title": "10. nóvember 2026 Strand Eldhamars GK – 35 árum eftir eitt mannskæðasta sjóslys síðustu áratuga",
           "url": "https://www.siminn.is/frettir/eldhamar-35-arum-eftir-eitt-mannskaedasta-sjoslys-sidustu-aratuga",
-          "score": 44,
+          "score": 40,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
             "siminn"
@@ -398,7 +414,7 @@
         {
           "title": "05. nóvember 2026 Frá ritsíma til 5G: 120 ára saga Símans",
           "url": "https://www.siminn.is/frettir/120-ara-saga-simans",
-          "score": 40,
+          "score": 44,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
             "siminn"
@@ -424,39 +440,23 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.187Z"
+      "lastChecked": "2026-11-30T20:16:36.014Z"
     },
     {
-      "name": "Campaign",
-      "url": "https://www.campaignlive.co.uk/rss",
-      "type": "rss",
-      "market": "Global",
-      "focus": "global-marketing",
-      "status": "failed",
-      "httpStatus": 403,
+      "name": "Cirkus",
+      "url": "https://cirkus.is/",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "agency",
+      "status": "success",
+      "httpStatus": 200,
       "itemsFound": 0,
       "itemsAfterFilter": 0,
       "itemsRejected": 0,
       "rejectionReasons": {},
       "rejectedItems": [],
-      "errorMessage": "RSS URL responded HTTP 403",
-      "lastChecked": "2026-11-23T19:15:47.189Z"
-    },
-    {
-      "name": "Marketing Week",
-      "url": "https://www.marketingweek.com/feed/",
-      "type": "rss",
-      "market": "Global",
-      "focus": "global-marketing",
-      "status": "failed",
-      "httpStatus": 403,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
-      "errorMessage": "RSS URL responded HTTP 403",
-      "lastChecked": "2026-11-23T19:15:47.190Z"
+      "errorMessage": "HTML fetched, but no article links matched; page may rely on JavaScript or unsupported selectors.",
+      "lastChecked": "2026-11-30T20:16:36.011Z"
     },
     {
       "name": "Adweek",
@@ -467,85 +467,16 @@
       "status": "success",
       "httpStatus": 200,
       "itemsFound": 10,
-      "itemsAfterFilter": 7,
-      "itemsRejected": 3,
+      "itemsAfterFilter": 6,
+      "itemsRejected": 4,
       "rejectionReasons": {
         "weak-market-relevance": 2,
-        "score-below-threshold": 1
-      },
-      "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.189Z"
-    },
-    {
-      "name": "Design Week",
-      "url": "https://www.designweek.co.uk/feed/",
-      "type": "rss",
-      "market": "Global",
-      "focus": "branding-design",
-      "status": "failed",
-      "httpStatus": 403,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
-      "errorMessage": "RSS URL responded HTTP 403",
-      "lastChecked": "2026-11-23T19:15:47.191Z"
-    },
-    {
-      "name": "Creative Review",
-      "url": "https://www.creativereview.co.uk/feed/",
-      "type": "rss",
-      "market": "Global",
-      "focus": "creative-case",
-      "status": "failed",
-      "httpStatus": 403,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
-      "errorMessage": "RSS URL responded HTTP 403",
-      "lastChecked": "2026-11-23T19:15:47.192Z"
-    },
-    {
-      "name": "Nieman Lab",
-      "url": "https://www.niemanlab.org/feed/",
-      "type": "rss",
-      "market": "Global",
-      "focus": "media-platform",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 30,
-      "itemsAfterFilter": 5,
-      "itemsRejected": 25,
-      "rejectionReasons": {
-        "weak-market-relevance": 8,
         "blocked-keyword-or-topic": 1,
-        "score-below-threshold": 1,
-        "ai-not-marketing-related": 1,
-        "no-new-articles-in-window": 14
+        "ai-not-marketing-related": 1
       },
       "rejectedItems": [],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.192Z"
-    },
-    {
-      "name": "Canva",
-      "url": "https://www.canva.com/newsroom/news/",
-      "type": "html",
-      "market": "Global",
-      "focus": "ai-platform",
-      "status": "failed",
-      "httpStatus": 403,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
-      "errorMessage": "HTML URL responded HTTP 403",
-      "lastChecked": "2026-11-23T19:15:47.194Z"
+      "lastChecked": "2026-11-30T20:16:36.017Z"
     },
     {
       "name": "Krónan",
@@ -555,13 +486,13 @@
       "focus": "brand",
       "status": "success",
       "httpStatus": 200,
-      "itemsFound": 216,
+      "itemsFound": 217,
       "itemsAfterFilter": 0,
-      "itemsRejected": 216,
+      "itemsRejected": 217,
       "rejectionReasons": {
-        "source-item-limit": 56,
-        "no-new-articles-in-window": 145,
-        "weak-market-relevance": 13,
+        "source-item-limit": 57,
+        "no-new-articles-in-window": 144,
+        "weak-market-relevance": 14,
         "duplicate-url": 2
       },
       "rejectedItems": [
@@ -627,23 +558,7 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.187Z"
-    },
-    {
-      "name": "Bláa lónið",
-      "url": "https://www.bluelagoon.com/news",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "brand",
-      "status": "failed",
-      "httpStatus": 404,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
-      "errorMessage": "HTML URL responded HTTP 404",
-      "lastChecked": "2026-11-23T19:15:47.188Z"
+      "lastChecked": "2026-11-30T20:16:36.015Z"
     },
     {
       "name": "The Drum",
@@ -652,41 +567,21 @@
       "market": "Global",
       "focus": "global-marketing",
       "status": "failed",
-      "httpStatus": 404,
+      "httpStatus": 403,
       "itemsFound": 0,
       "itemsAfterFilter": 0,
       "itemsRejected": 0,
       "rejectionReasons": {},
       "rejectedItems": [],
-      "errorMessage": "RSS URL responded HTTP 404",
-      "lastChecked": "2026-11-23T19:15:47.191Z"
+      "errorMessage": "RSS URL responded HTTP 403",
+      "lastChecked": "2026-11-30T20:16:36.019Z"
     },
     {
-      "name": "Marketing Brew",
-      "url": "https://www.marketingbrew.com/feed.xml",
+      "name": "Design Week",
+      "url": "https://www.designweek.co.uk/feed/",
       "type": "rss",
       "market": "Global",
-      "focus": "global-marketing",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 40,
-      "itemsAfterFilter": 17,
-      "itemsRejected": 23,
-      "rejectionReasons": {
-        "blocked-keyword-or-topic": 5,
-        "hiring-not-marketing-or-communications": 1,
-        "no-new-articles-in-window": 17
-      },
-      "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.192Z"
-    },
-    {
-      "name": "VB",
-      "url": "https://vb.is/feed/",
-      "type": "rss",
-      "market": "Icelandic",
-      "focus": "icelandic-market",
+      "focus": "branding-design",
       "status": "failed",
       "httpStatus": 403,
       "itemsFound": 0,
@@ -694,8 +589,60 @@
       "itemsRejected": 0,
       "rejectionReasons": {},
       "rejectedItems": [],
-      "errorMessage": "RSS URL responded HTTP 403; attempted HTML fallback https://vb.is/; HTML URL responded HTTP 403",
-      "lastChecked": "2026-11-23T19:15:47.180Z"
+      "errorMessage": "RSS URL responded HTTP 403",
+      "lastChecked": "2026-11-30T20:16:36.020Z"
+    },
+    {
+      "name": "Meta",
+      "url": "https://about.fb.com/news/feed/",
+      "type": "rss",
+      "market": "Global",
+      "focus": "media-platform",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 10,
+      "itemsAfterFilter": 3,
+      "itemsRejected": 7,
+      "rejectionReasons": {
+        "ai-not-marketing-related": 4,
+        "blocked-keyword-or-topic": 1,
+        "score-below-threshold": 2
+      },
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-11-30T20:16:36.025Z"
+    },
+    {
+      "name": "Canva",
+      "url": "https://www.canva.com/newsroom/news/",
+      "type": "html",
+      "market": "Global",
+      "focus": "ai-platform",
+      "status": "failed",
+      "httpStatus": 403,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "HTML URL responded HTTP 403",
+      "lastChecked": "2026-11-30T20:16:36.024Z"
+    },
+    {
+      "name": "Campaign",
+      "url": "https://www.campaignlive.co.uk/rss",
+      "type": "rss",
+      "market": "Global",
+      "focus": "global-marketing",
+      "status": "failed",
+      "httpStatus": 403,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "RSS URL responded HTTP 403",
+      "lastChecked": "2026-11-30T20:16:36.018Z"
     },
     {
       "name": "Anthropic",
@@ -719,27 +666,7 @@
       },
       "rejectedItems": [],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.193Z"
-    },
-    {
-      "name": "Meta",
-      "url": "https://about.fb.com/news/feed/",
-      "type": "rss",
-      "market": "Global",
-      "focus": "media-platform",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 10,
-      "itemsAfterFilter": 4,
-      "itemsRejected": 6,
-      "rejectionReasons": {
-        "ai-not-marketing-related": 3,
-        "blocked-keyword-or-topic": 1,
-        "score-below-threshold": 2
-      },
-      "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.194Z"
+      "lastChecked": "2026-11-30T20:16:36.023Z"
     },
     {
       "name": "Brandenburg",
@@ -758,7 +685,7 @@
       },
       "rejectedItems": [],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.183Z"
+      "lastChecked": "2026-11-30T20:16:36.009Z"
     },
     {
       "name": "Adobe",
@@ -776,114 +703,92 @@
       },
       "rejectedItems": [],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.193Z"
+      "lastChecked": "2026-11-30T20:16:36.024Z"
     },
     {
-      "name": "Google News - íslenskar auglýsingastofur",
-      "url": "https://news.google.com/rss/search?q=(%22Pipar%2FTBWA%22%20OR%20%22Pipar%20TBWA%22%20OR%20Brandenburg%20OR%20%22Hv%C3%ADta%20h%C3%BAsi%C3%B0%22%20OR%20%22Hvita%20husid%22%20OR%20Cirkus%20OR%20Kontor)%20(herfer%C3%B0%20OR%20campaign%20OR%20case%20OR%20ver%C3%B0laun%20OR%20tilnefnd%20OR%20vann%20OR%20hlaut%20OR%20r%C3%A1%C3%B0in%20OR%20r%C3%A1%C3%B0inn)&hl=is&gl=IS&ceid=IS:is",
+      "name": "Marketing Brew",
+      "url": "https://www.marketingbrew.com/feed.xml",
+      "type": "rss",
+      "market": "Global",
+      "focus": "global-marketing",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 40,
+      "itemsAfterFilter": 16,
+      "itemsRejected": 24,
+      "rejectionReasons": {
+        "blocked-keyword-or-topic": 5,
+        "no-new-articles-in-window": 19
+      },
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-11-30T20:16:36.022Z"
+    },
+    {
+      "name": "VB",
+      "url": "https://vb.is/feed/",
       "type": "rss",
       "market": "Icelandic",
-      "focus": "agency-search",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 30,
+      "focus": "icelandic-market",
+      "status": "failed",
+      "httpStatus": 403,
+      "itemsFound": 0,
       "itemsAfterFilter": 0,
-      "itemsRejected": 30,
-      "rejectionReasons": {
-        "no-new-articles-in-window": 30
-      },
-      "rejectedItems": [
-        {
-          "title": "Meet Michigan's governor candidates in 2026 election: Donna Brandenburg - Michigan Public",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3c2alVxRXJ6RlVhdGRDX19HdTBpSl9DYXlrajNPTWRST1NZczZUOHhOV0c4UnJXeGRkeFFtVG5KVm1uaHc5TXFsc2JoZmlsYVpEbGxpdmc4ZThCSmxsRlhmTkJBZUNpNlc5dlBvX1c3VFJDZm45aDhwdExKbnBVTGJIU3AxWG02Q3R0RndxYVowcGIwOUxmMHNIMjd6UXRGeUJCbzc0OEJScno1WTVkVnNycDc0N3hTTkVhOHg0OFlpdDlNQThzOFNHbw?oc=5",
-          "score": 0,
-          "rejectionReason": "no-new-articles-in-window",
-          "matchedKeywords": [
-            "brandenburg"
-          ]
-        },
-        {
-          "title": "Germany: Police arrest suspect in power grid sabotage case - DW.com",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0pqbFctdk5DTzgyY19OUjl1S0ZVOW13dHhTbWtOUDJndDFOTlVXVmN4bGFMNThnZDlkMnNVZEN5NE9GNjdZMUlDTVNVOEszYkdzSkZGbWNseXhQZVZTN19aRnFCeWM4b3BCa19lS2dFWFNyVmFublMwLXdDWTAzYzdJVVMyRzQzSFlKZlU4YXhLQkHSAZMBQVVfeXFMTjZZUzZhUF9lREIwenBWUF9aMVg2ZVp5X0U2YkVFbjRodDFHdVpkc2ZfVi1Nc2pMazA1V25ZZ21kSV9ianNUUm16MktHX0pHZXVNLS1HbFYzTG5TQ1J4eGp0enZ3ZDNxMjZSbDFsZklJY3prMVZ2SVhkaDZWeEx6ckVXb2wzTzJtbWN5NEdTcWtobVJR?oc=5",
-          "score": 0,
-          "rejectionReason": "no-new-articles-in-window",
-          "matchedKeywords": [
-            "case",
-            "case",
-            "case"
-          ]
-        },
-        {
-          "title": "Skin Cancer Cases Rise Sharply in Berlin and Brandenburg - The Berliner",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUW5JdlBuR1NwOHYtZEN1QURESEQ1MEdjYlV6bHNVRTlYOUtpaDRId0hBOTdzeFRNR1hkU1JVV1VSYWNpMllzWXJEbk9TcEVuaUtDM3FOSk91QTctRzljSDZRaE1HWVJZQmRJcDkwZFo3STl0S1R5TEMxdnVkLU9RWlNPbVhJMkwxOTc0bnFnMU1XZ2xTZHBPQkRzUTVkUTJveVUyLXFsaDR6Zw?oc=5",
-          "score": 0,
-          "rejectionReason": "no-new-articles-in-window",
-          "matchedKeywords": [
-            "brandenburg"
-          ]
-        },
-        {
-          "title": "Germany: First case of ASF in wild boar in Cottbus, Brandenburg - Swine news - pig333, pig to pork community - 3tres3.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb2lxWGphd281bmtQVTUxcF8zaDQwYkZmQjZYUnhYb1lJQV9iX2lxZERZMmlsYm82Y3I1YUNxcU9VS3RlajFpbFRyZWJGTmFMS0JxX2NDZzVTcHQ2NENvUTQ1bkEyTFNxTlFMbWhKUTdEbUFBZV8tUnNYOXR3VTFURVdEcjBGeVcwakxHQ0Fqcmw0d0J4bTNpTEJUdWY1WTR2NkkzaGNVcDFJWTVQN09RN0Rn?oc=5",
-          "score": 0,
-          "rejectionReason": "no-new-articles-in-window",
-          "matchedKeywords": [
-            "case",
-            "case",
-            "brandenburg",
-            "case"
-          ]
-        },
-        {
-          "title": "Brandenburg v. Ohio (1969) - The National Constitution Center",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0t3MGQ0UkdKYnVSMzlTTTVieVM2QXczRWF6VW4wT1hGV3RzcVVLRGwycWhZNnBUV1hRRmdRTHdpT2UzeTdOa0pQQ3g4MXRXU1ZvY25Xekt1bTNYbFE2WkhJXzNHbWc5RjRxbXNCeHBDX3doRTQtdXF2ajZqdGJEbEp1OUxlRm5lcUZROVlBM2hkenlURkpYaQ?oc=5",
-          "score": 0,
-          "rejectionReason": "no-new-articles-in-window",
-          "matchedKeywords": [
-            "brandenburg"
-          ]
-        }
-      ],
-      "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.186Z"
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "RSS URL responded HTTP 403; attempted HTML fallback https://vb.is/; HTML URL responded HTTP 403",
+      "lastChecked": "2026-11-30T20:16:36.005Z"
     },
     {
-      "name": "Brandingmag",
-      "url": "https://www.brandingmag.com/feed/",
+      "name": "Creative Review",
+      "url": "https://www.creativereview.co.uk/feed/",
       "type": "rss",
       "market": "Global",
-      "focus": "branding-design",
+      "focus": "creative-case",
+      "status": "failed",
+      "httpStatus": 403,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "RSS URL responded HTTP 403",
+      "lastChecked": "2026-11-30T20:16:36.021Z"
+    },
+    {
+      "name": "Marketing Week",
+      "url": "https://www.marketingweek.com/feed/",
+      "type": "rss",
+      "market": "Global",
+      "focus": "global-marketing",
+      "status": "failed",
+      "httpStatus": 403,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "RSS URL responded HTTP 403",
+      "lastChecked": "2026-11-30T20:16:36.018Z"
+    },
+    {
+      "name": "Kontor",
+      "url": "https://kontor.is/",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "agency",
       "status": "success",
       "httpStatus": 200,
-      "itemsFound": 20,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 20,
+      "itemsFound": 11,
+      "itemsAfterFilter": 6,
+      "itemsRejected": 5,
       "rejectionReasons": {
-        "no-new-articles-in-window": 20
+        "navigation-or-non-article-link": 5
       },
       "rejectedItems": [],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.192Z"
-    },
-    {
-      "name": "Google",
-      "url": "https://blog.google/technology/ai/rss/",
-      "type": "rss",
-      "market": "Global",
-      "focus": "ai-platform",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 20,
-      "itemsAfterFilter": 4,
-      "itemsRejected": 16,
-      "rejectionReasons": {
-        "score-below-threshold": 8,
-        "hiring-not-marketing-or-communications": 1,
-        "no-new-articles-in-window": 7
-      },
-      "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.194Z"
+      "lastChecked": "2026-11-30T20:16:36.012Z"
     },
     {
       "name": "Íslandsstofa",
@@ -957,7 +862,66 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.188Z"
+      "lastChecked": "2026-11-30T20:16:36.017Z"
+    },
+    {
+      "name": "Google",
+      "url": "https://blog.google/technology/ai/rss/",
+      "type": "rss",
+      "market": "Global",
+      "focus": "ai-platform",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 20,
+      "itemsAfterFilter": 2,
+      "itemsRejected": 18,
+      "rejectionReasons": {
+        "score-below-threshold": 4,
+        "hiring-not-marketing-or-communications": 1,
+        "no-new-articles-in-window": 13
+      },
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-11-30T20:16:36.025Z"
+    },
+    {
+      "name": "Nieman Lab",
+      "url": "https://www.niemanlab.org/feed/",
+      "type": "rss",
+      "market": "Global",
+      "focus": "media-platform",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 30,
+      "itemsAfterFilter": 5,
+      "itemsRejected": 25,
+      "rejectionReasons": {
+        "hiring-not-marketing-or-communications": 2,
+        "weak-market-relevance": 4,
+        "blocked-keyword-or-topic": 1,
+        "no-new-articles-in-window": 18
+      },
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-11-30T20:16:36.022Z"
+    },
+    {
+      "name": "Brandingmag",
+      "url": "https://www.brandingmag.com/feed/",
+      "type": "rss",
+      "market": "Global",
+      "focus": "branding-design",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 20,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 20,
+      "rejectionReasons": {
+        "no-new-articles-in-window": 20
+      },
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-11-30T20:16:36.021Z"
     },
     {
       "name": "Landsbankinn",
@@ -989,9 +953,18 @@
           ]
         },
         {
+          "title": "Erlendir sjóðir frá Goldman Sachs nú í sjálfsafgreiðslu hjá Landsbankanum",
+          "url": "https://www.landsbankinn.is/frettir/2026/11/30/erlendir-sjodir-fra-goldman-sachs-nu-i-sjalfsafgreidslu-hja-landsbankanum",
+          "score": 40,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "landsbankinn"
+          ]
+        },
+        {
           "title": "Landsbankinn 140 ára og TM 70 ára – komdu í afmælisveislu!",
           "url": "https://www.landsbankinn.is/frettir/2026/08/18/landsbankinn-140-ara-og-tm-70-ara",
-          "score": 40,
+          "score": 44,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
             "landsbankinn"
@@ -1009,15 +982,6 @@
         {
           "title": "Landsbréf skila góðum árangri á fyrri hluta ársins 2026",
           "url": "https://www.landsbankinn.is/frettir/2026/08/27/landsbref-skila-godum-arangri-a-fyrri-hluta-arsins-2026",
-          "score": 44,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "landsbankinn"
-          ]
-        },
-        {
-          "title": "Tólf hlutu styrk úr Gleðigöngupotti Hinsegin daga og Landsbankans",
-          "url": "https://www.landsbankinn.is/frettir/2026/08/05/tolf-hlutu-styrk-ur-gledigongupotti-hinsegin-daga-og-landsbankans",
           "score": 40,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
@@ -1026,7 +990,7 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.188Z"
+      "lastChecked": "2026-11-30T20:16:36.016Z"
     },
     {
       "name": "Sýn",
@@ -1047,7 +1011,7 @@
         {
           "title": "Fréttir KKÍ TV - Bylting í útsendingum frá íslenskum körfubolta",
           "url": "https://syn.is/frettir/kki-tv-bylting-i-utsendingum-fra-islenskum-koerfubolta",
-          "score": 40,
+          "score": 44,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": []
         },
@@ -1079,7 +1043,7 @@
         {
           "title": "Sýn Fjárfestafundur 27. febrúar kl. 08:30",
           "url": "https://syn.is/frettir/fjarfestafundur-27-februar-kl-08-30",
-          "score": 40,
+          "score": 44,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
             "sýn"
@@ -1087,7 +1051,73 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.189Z"
+      "lastChecked": "2026-11-30T20:16:36.017Z"
+    },
+    {
+      "name": "Google News - íslenskar auglýsingastofur",
+      "url": "https://news.google.com/rss/search?q=(%22Pipar%2FTBWA%22%20OR%20%22Pipar%20TBWA%22%20OR%20Brandenburg%20OR%20%22Hv%C3%ADta%20h%C3%BAsi%C3%B0%22%20OR%20%22Hvita%20husid%22%20OR%20Cirkus%20OR%20Kontor)%20(herfer%C3%B0%20OR%20campaign%20OR%20case%20OR%20ver%C3%B0laun%20OR%20tilnefnd%20OR%20vann%20OR%20hlaut%20OR%20r%C3%A1%C3%B0in%20OR%20r%C3%A1%C3%B0inn)&hl=is&gl=IS&ceid=IS:is",
+      "type": "rss",
+      "market": "Icelandic",
+      "focus": "agency-search",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 76,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 76,
+      "rejectionReasons": {
+        "no-new-articles-in-window": 76
+      },
+      "rejectedItems": [
+        {
+          "title": "Germany: Police arrest suspect in power grid sabotage case - DW.com",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQS0pqbFctdk5DTzgyY19OUjl1S0ZVOW13dHhTbWtOUDJndDFOTlVXVmN4bGFMNThnZDlkMnNVZEN5NE9GNjdZMUlDTVNVOEszYkdzSkZGbWNseXhQZVZTN19aRnFCeWM4b3BCa19lS2dFWFNyVmFublMwLXdDWTAzYzdJVVMyRzQzSFlKZlU4YXhLQkHSAZMBQVVfeXFMTjZZUzZhUF9lREIwenBWUF9aMVg2ZVp5X0U2YkVFbjRodDFHdVpkc2ZfVi1Nc2pMazA1V25ZZ21kSV9ianNUUm16MktHX0pHZXVNLS1HbFYzTG5TQ1J4eGp0enZ3ZDNxMjZSbDFsZklJY3prMVZ2SVhkaDZWeEx6ckVXb2wzTzJtbWN5NEdTcWtobVJR?oc=5",
+          "score": 0,
+          "rejectionReason": "no-new-articles-in-window",
+          "matchedKeywords": [
+            "case",
+            "case",
+            "case"
+          ]
+        },
+        {
+          "title": "Meet Michigan's governor candidates in 2026 election: Donna Brandenburg - Michigan Public",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3c2alVxRXJ6RlVhdGRDX19HdTBpSl9DYXlrajNPTWRST1NZczZUOHhOV0c4UnJXeGRkeFFtVG5KVm1uaHc5TXFsc2JoZmlsYVpEbGxpdmc4ZThCSmxsRlhmTkJBZUNpNlc5dlBvX1c3VFJDZm45aDhwdExKbnBVTGJIU3AxWG02Q3R0RndxYVowcGIwOUxmMHNIMjd6UXRGeUJCbzc0OEJScno1WTVkVnNycDc0N3hTTkVhOHg0OFlpdDlNQThzOFNHbw?oc=5",
+          "score": 0,
+          "rejectionReason": "no-new-articles-in-window",
+          "matchedKeywords": [
+            "brandenburg"
+          ]
+        },
+        {
+          "title": "Meade County, Kentucky midterm election results - WLKY",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNldLYXRfaDQyTFI2SmdSejhDZjc1YUVCYTk3WDY3bzlNMlFoWjhPLWxYY05oSFJMNGxYbUM2YkFPQ2J2ekxoOUxFWENMbzdyRUN6d3BybUJiSlNWN3MxRGwycjZocmwwMFJCdEJpM09pZ0VJdTZlY2UtSE1CSW14RTJOZVZKelJ0RHYxaWlTUmpfUGc?oc=5",
+          "score": 0,
+          "rejectionReason": "no-new-articles-in-window",
+          "matchedKeywords": []
+        },
+        {
+          "title": "Man arrested in 1994 cold case stabbing death - cbs8.com",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2pGSHMybGMzN2VYbUdrUnRNbXc2Um5SRFB0YXE3QnB4WE0wZVdVLUlLR3RSaU5FZVVhdTlOZWhzdHZyX000Tm0zS1B6Uld6X0kwZHZoXzhJbXBTbmFiTDJsRkhGWTI4SnJRcHh2WFpyRWJuRFRhQ2MyN1E0OGotWUhhcHFvamJTbFNDcnRYSHl0Q2FLU09NQkhBcXlaM1JUX2luYTNBdFRUY1NWdkI5eTFjOU5NXzlkcU5XT1ltTXJORmtyUFFmZU51UQ?oc=5",
+          "score": 0,
+          "rejectionReason": "no-new-articles-in-window",
+          "matchedKeywords": [
+            "case",
+            "case",
+            "case"
+          ]
+        },
+        {
+          "title": "Skin Cancer Cases Rise Sharply in Berlin and Brandenburg - The Berliner",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUW5JdlBuR1NwOHYtZEN1QURESEQ1MEdjYlV6bHNVRTlYOUtpaDRId0hBOTdzeFRNR1hkU1JVV1VSYWNpMllzWXJEbk9TcEVuaUtDM3FOSk91QTctRzljSDZRaE1HWVJZQmRJcDkwZFo3STl0S1R5TEMxdnVkLU9RWlNPbVhJMkwxOTc0bnFnMU1XZ2xTZHBPQkRzUTVkUTJveVUyLXFsaDR6Zw?oc=5",
+          "score": 0,
+          "rejectionReason": "no-new-articles-in-window",
+          "matchedKeywords": [
+            "brandenburg"
+          ]
+        }
+      ],
+      "errorMessage": "",
+      "lastChecked": "2026-11-30T20:16:36.013Z"
     },
     {
       "name": "OpenAI",
@@ -1097,38 +1127,18 @@
       "focus": "ai-platform",
       "status": "success",
       "httpStatus": 200,
-      "itemsFound": 1422,
+      "itemsFound": 1433,
       "itemsAfterFilter": 8,
-      "itemsRejected": 1414,
+      "itemsRejected": 1425,
       "rejectionReasons": {
-        "ai-not-marketing-related": 29,
+        "ai-not-marketing-related": 15,
         "weak-market-relevance": 4,
-        "score-below-threshold": 6,
-        "blocked-keyword-or-topic": 1,
-        "hiring-not-marketing-or-communications": 1,
-        "no-new-articles-in-window": 1373
+        "score-below-threshold": 5,
+        "no-new-articles-in-window": 1401
       },
       "rejectedItems": [],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.193Z"
-    },
-    {
-      "name": "Kontor",
-      "url": "https://kontor.is/",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "agency",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 11,
-      "itemsAfterFilter": 6,
-      "itemsRejected": 5,
-      "rejectionReasons": {
-        "navigation-or-non-article-link": 5
-      },
-      "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.185Z"
+      "lastChecked": "2026-11-30T20:16:36.023Z"
     },
     {
       "name": "Arion banki",
@@ -1149,7 +1159,7 @@
         {
           "title": "Arion banki breyt­ir vöxtum óverðtryggðra íbúðalána með fasta vexti",
           "url": "https://www.arionbanki.is/frettir/arion-banki-breytir-voextum-overdtryggdra-ibudalana-med-fasta-vexti-2026-11-20",
-          "score": 40,
+          "score": 44,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
             "arion"
@@ -1158,7 +1168,7 @@
         {
           "title": "Arion banki styrkir Reykjalund um þrjár milljónir króna",
           "url": "https://www.arionbanki.is/frettir/arion-banki-styrkir-reykjalund-um-thrjar-milljonir-krona",
-          "score": 40,
+          "score": 44,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
             "arion"
@@ -1167,6 +1177,15 @@
         {
           "title": "Afkoma Arion banka á þriðja ársfjórðungi 2026",
           "url": "https://www.arionbanki.is/frettir/afkoma-arion-banka-a-thridja-arsfjordungi-2026",
+          "score": 44,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "arion"
+          ]
+        },
+        {
+          "title": "Arion banki verðlaunar nemendur við HÍ",
+          "url": "https://www.arionbanki.is/frettir/arion-banki-verdlaunar-nemendur-vid-hi",
           "score": 40,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
@@ -1176,16 +1195,7 @@
         {
           "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
           "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
-          "score": 40,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "arion"
-          ]
-        },
-        {
-          "title": "Arion banki og Kardio í samstarf",
-          "url": "https://www.arionbanki.is/frettir/arion-banki-og-kardio-i-samstarf",
-          "score": 40,
+          "score": 44,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
             "arion"
@@ -1193,23 +1203,7 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-11-23T19:15:47.187Z"
-    },
-    {
-      "name": "Nova",
-      "url": "https://www.nova.is/frettir",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "brand",
-      "status": "failed",
-      "httpStatus": null,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
-      "errorMessage": "The operation was aborted.",
-      "lastChecked": "2026-11-23T19:15:47.186Z"
+      "lastChecked": "2026-11-30T20:16:36.015Z"
     }
   ]
 }
