@@ -1,20 +1,20 @@
-# IMARK vaktin — samfélagsmiðlaefni 2026-11-23
+# IMARK vaktin — samfélagsmiðlaefni 2026-12-14
 
 ## Story 1
-**🔎 Auglýsingar í gervigreindarleit**
+**🛒 Fjórðungur Cyber Week sölunnar tengdur gervigreind**
 
-Microsoft birtir nú auglýsingar í AI Overviews og AI Mode í Bing, líka í framhaldsspurningum. Leitin er að breytast í samtal. Hefur þú hugsað um hvernig vörumerkið þitt birtist þar?
+Fimmti hver kaupandi byrjaði innkaupin með gervigreind, samkvæmt Salesforce. Skýrar vöruupplýsingar skipta því meira máli en áður. Er netverslunin ykkar tilbúin?
 
 ---
 
 ## Story 2
-**🛒 Gervigreind að versla fyrir okkur?**
+**⚠️ ESB gagnrýnir Meta fyrir svikaauglýsingar**
 
-Visa prófaði 22 gervigreindarlíkön sem kaupendur og þau féllu í 42,8% tilvika. Skýrar vöruupplýsingar skipta því sífellt meira máli. Eru þínar tilbúnar?
+Framkvæmdastjórnin telur að Meta hafi ekki gert nóg gegn svikaauglýsingum á Facebook og Instagram. Traust á auglýsingum er undir. Hvernig verjið þið vörumerkið ykkar?
 
 ---
 
 ## Story 3
-**📊 Hver er arðsemin af gervigreindinni?**
+**📈 Auglýsingamarkaðurinn vex um 11%**
 
-89% markaðsfólks jók útgjöld til gervigreindarleitar en aðeins 24% sjá hvað það skilar. Hvernig mælið þið árangur?
+WPP Media spáir 11% vexti 2026 og 8,5% árið 2027. Fjármagnið fer til samfélagsmiðla, streymis og smásölumiðla. Hvernig lítur ykkar miðlamix út?

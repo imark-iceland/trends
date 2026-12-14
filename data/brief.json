@@ -1,8 +1,38 @@
 {
-  "weekId": "2026-W49",
-  "publishedAt": "2026-12-03",
+  "weekId": "2026-W51",
+  "publishedAt": "2026-12-14",
   "editor": "IMARK ritstjorn",
   "items": [
+    {
+      "title": "ESB: Meta brást í baráttunni við svikaauglýsingar",
+      "category": "AI, reglur og gagnsæi",
+      "source": "Help Net Security",
+      "link": "https://helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa",
+      "date": "2026-12-03",
+      "iceland": true,
+      "summary": "Framkvæmdastjórn ESB telur í bráðabirgðaniðurstöðum að Meta hafi brotið gegn stafrænu þjónustulögunum (DSA) með því að ná ekki nægilega vel utan um svikaauglýsingar á Facebook og Instagram. Þar á meðal eru auglýsingar með gervigreindarmyndum af þekktu fólki. Verði niðurstaðan staðfest getur sektin numið allt að 6% af árlegri heimstekjum Meta, en Meta mótmælir niðurstöðunni.",
+      "whyItMatters": "DSA gildir einnig á Íslandi í gegnum EES, og traust á samfélagsmiðlaauglýsingum skiptir íslensk vörumerki máli. Gott er að fara yfir hvar auglýsingar birtast og hvernig vörumerkið ver sig gegn eftirlíkingum."
+    },
+    {
+      "title": "WPP Media spáir 11% vexti auglýsingamarkaðar 2026",
+      "category": "Auglýsingamarkaður",
+      "source": "Marketing Dive",
+      "link": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
+      "date": "2026-12-07",
+      "iceland": false,
+      "summary": "WPP Media hefur hækkað spá sína um vöxt auglýsingamarkaðar í heiminum árið 2026 í 11% og spáir 8,5% vexti 2027. Samfélagsmiðlar eru taldir ná um 454 milljörðum dala og streymissjónvarp vex um 16,5%. Samkvæmt fréttum er því spáð að vöxtur samfélagsmiðla hægi á sér frá 2027 vegna aukins regluþrýstings.",
+      "whyItMatters": "Fjármagn heldur áfram að færast yfir á samfélagsmiðla, streymi og smásölumiðla. Íslenskt markaðsfólk getur notað þetta til að rýna í eigin fjárfestingarmix fyrir næsta ár."
+    },
+    {
+      "title": "Cyber Week 2026: fjórðungur sölu tengdur gervigreind",
+      "category": "Neytendahegðun",
+      "source": "Salesforce",
+      "link": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+      "date": "2026-12-03",
+      "iceland": false,
+      "summary": "Samkvæmt gögnum Salesforce nam netsala á heimsvísu í Cyber Week 352,4 milljörðum dala, 4,7% meira en í fyrra. Fimmti hver kaupandi byrjaði innkaupin með gervigreind og um fjórðungur sölunnar er rakinn til gervigreindar og aðstoðarmanna. Tölurnar eru frá Salesforce sjálfu og því ber að túlka þær með fyrirvara.",
+      "whyItMatters": "Neytendur nota gervigreind í auknum mæli til að finna vörur fyrir jólin. Skýrar vöruupplýsingar og gott efni á vefsíðum verða því mikilvægari fyrir íslenskar netverslanir."
+    },
     {
       "title": "Abercrombie nýtir raunverulegt par og vinsæla sjónvarpsþætti í jólaherferð",
       "category": "Samfélagsmiðlar, afþreying og vörumerkjamenning",
