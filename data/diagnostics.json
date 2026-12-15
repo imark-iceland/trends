@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T20:48:31.384Z",
+  "generatedAt": "2026-12-15T03:41:48.787Z",
   "noIcelandicItems": false,
   "summary": {
     "totalSources": 37,
     "totalSourcesSuccessful": 26,
     "icelandicSources": 22,
-    "icelandicSourcesWorking": 15,
-    "icelandicItemsSelected": 9
+    "icelandicSourcesWorking": 14,
+    "icelandicItemsSelected": 8
   },
   "sources": [
     {
@@ -73,7 +73,7 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.068Z"
+      "lastChecked": "2026-12-15T03:41:40.974Z"
     },
     {
       "name": "VB",
@@ -89,7 +89,7 @@
       "rejectionReasons": {},
       "rejectedItems": [],
       "errorMessage": "HTML URL responded HTTP 403",
-      "lastChecked": "2026-12-07T20:48:23.084Z"
+      "lastChecked": "2026-12-15T03:41:40.985Z"
     },
     {
       "name": "Mbl Viðskipti",
@@ -100,53 +100,56 @@
       "status": "success",
       "httpStatus": 200,
       "itemsFound": 20,
-      "itemsAfterFilter": 1,
-      "itemsRejected": 19,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 20,
       "rejectionReasons": {
-        "weak-market-relevance": 18,
-        "ai-not-marketing-related": 1
+        "hiring-not-marketing-or-communications": 1,
+        "weak-market-relevance": 19
       },
       "rejectedItems": [
         {
-          "title": "6,3 milljarða króna fjárfesting í Oculis",
-          "url": "https://www.mbl.is/vidskipti/frettir/2026/12/07/6_3_milljarda_krona_fjarfesting_i_oculis/",
-          "score": 54,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
+          "title": "Sigrún nýr forstjóri Norðuráls",
+          "url": "https://www.mbl.is/vidskipti/frettir/2026/12/14/sigrun_nyr_forstjori_nordurals/",
+          "score": 94,
+          "rejectionReason": "hiring-not-marketing-or-communications",
+          "matchedKeywords": [
+            "ráðin",
+            "ráðin"
+          ]
         },
         {
-          "title": "Fimm flugleggir í heild sem féllu niður um helgina",
-          "url": "https://www.mbl.is/frettir/innlent/2026/12/07/fimm_flugleggir_i_heild_sem_fellu_nidur_um_helgina/",
-          "score": 54,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
-        },
-        {
-          "title": "Höfnun á 199 milljóna tilboði ógilt",
-          "url": "https://www.mbl.is/frettir/innlent/2026/12/07/hofnun_a_199_milljona_tilbodi_ogilt/",
-          "score": 54,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
-        },
-        {
-          "title": "New York Times kaupir kvikmyndasíðuna Letterboxd",
-          "url": "https://www.mbl.is/vidskipti/frettir/2026/12/07/new_york_times_kaupir_kvikmyndasiduna_letterboxd/",
-          "score": 54,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
-        },
-        {
-          "title": "Icelandair svarar flugmönnum: 390 þúsund fyrir frídag",
-          "url": "https://www.mbl.is/frettir/innlent/2026/12/07/icelandair_svarar_flugmonnum_390_thusund_fyrir_frid/",
+          "title": "Árvakur og Sýn fá viðbótarstuðning",
+          "url": "https://www.mbl.is/vidskipti/frettir/2026/12/14/arvakur_og_syn_fa_vidbotarstudning/",
           "score": 54,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
-            "icelandair"
+            "sýn"
           ]
+        },
+        {
+          "title": "Daði telur rúmlega tíu milljarða halla ólíklegan",
+          "url": "https://www.mbl.is/frettir/innlent/2026/12/14/dadi_telur_rumlega_tiu_milljarda_halla_oliklegan/",
+          "score": 54,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": []
+        },
+        {
+          "title": "Léttari umbúðir draga úr kolefnissporinu",
+          "url": "https://www.mbl.is/200milur/frettir/2026/12/14/lettari_umbudir_draga_ur_kolefnissporinu/",
+          "score": 54,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": []
+        },
+        {
+          "title": "Tix.is selt úr landi",
+          "url": "https://www.mbl.is/vidskipti/frettir/2026/12/14/tix_is_selt_ur_landi/",
+          "score": 53,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": []
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.085Z"
+      "lastChecked": "2026-12-15T03:41:40.986Z"
     },
     {
       "name": "Pipar/TBWA",
@@ -222,7 +225,23 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.087Z"
+      "lastChecked": "2026-12-15T03:41:40.987Z"
+    },
+    {
+      "name": "Markaðsmál",
+      "url": "https://markadsmal.is/feed/",
+      "type": "rss",
+      "market": "Icelandic",
+      "focus": "icelandic-market",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-12-15T03:41:40.975Z"
     },
     {
       "name": "Hvíta húsið",
@@ -240,7 +259,7 @@
       },
       "rejectedItems": [],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.088Z"
+      "lastChecked": "2026-12-15T03:41:40.988Z"
     },
     {
       "name": "Icelandair",
@@ -256,49 +275,23 @@
       "rejectionReasons": {},
       "rejectedItems": [],
       "errorMessage": "HTML URL responded HTTP 403",
-      "lastChecked": "2026-12-07T20:48:23.092Z"
+      "lastChecked": "2026-12-15T03:41:40.990Z"
     },
     {
-      "name": "Markaðsmál",
-      "url": "https://markadsmal.is/feed/",
+      "name": "Vísir Viðskipti",
+      "url": "https://www.visir.is/rss/section/vidskipti",
       "type": "rss",
       "market": "Icelandic",
       "focus": "icelandic-market",
       "status": "success",
       "httpStatus": 200,
-      "itemsFound": 1,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 1,
-      "rejectionReasons": {
-        "no-new-articles-in-window": 1
-      },
-      "rejectedItems": [
-        {
-          "title": "Hello world!",
-          "url": "https://markadsmal.is/hello-world/",
-          "score": 0,
-          "rejectionReason": "no-new-articles-in-window",
-          "matchedKeywords": []
-        }
-      ],
-      "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.069Z"
-    },
-    {
-      "name": "Bláa lónið",
-      "url": "https://www.bluelagoon.com/news",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "brand",
-      "status": "failed",
-      "httpStatus": 403,
       "itemsFound": 0,
       "itemsAfterFilter": 0,
       "itemsRejected": 0,
       "rejectionReasons": {},
       "rejectedItems": [],
-      "errorMessage": "HTML URL responded HTTP 403",
-      "lastChecked": "2026-12-07T20:48:23.095Z"
+      "errorMessage": "",
+      "lastChecked": "2026-12-15T03:41:40.986Z"
     },
     {
       "name": "Cirkus",
@@ -314,7 +307,23 @@
       "rejectionReasons": {},
       "rejectedItems": [],
       "errorMessage": "HTML fetched, but no article links matched; page may rely on JavaScript or unsupported selectors.",
-      "lastChecked": "2026-12-07T20:48:23.090Z"
+      "lastChecked": "2026-12-15T03:41:40.989Z"
+    },
+    {
+      "name": "Bláa lónið",
+      "url": "https://www.bluelagoon.com/news",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "brand",
+      "status": "failed",
+      "httpStatus": 403,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "HTML URL responded HTTP 403",
+      "lastChecked": "2026-12-15T03:41:40.992Z"
     },
     {
       "name": "Krónan",
@@ -396,7 +405,7 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.093Z"
+      "lastChecked": "2026-12-15T03:41:40.991Z"
     },
     {
       "name": "Nova",
@@ -412,23 +421,74 @@
       "rejectionReasons": {},
       "rejectedItems": [],
       "errorMessage": "HTML URL responded HTTP 404",
-      "lastChecked": "2026-12-07T20:48:23.092Z"
+      "lastChecked": "2026-12-15T03:41:40.990Z"
     },
     {
-      "name": "Adweek",
-      "url": "https://www.adweek.com/feed/",
-      "type": "rss",
-      "market": "Global",
-      "focus": "global-marketing",
+      "name": "Síminn",
+      "url": "https://www.siminn.is/frettir",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "brand",
       "status": "success",
       "httpStatus": 200,
-      "itemsFound": 10,
-      "itemsAfterFilter": 10,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
+      "itemsFound": 25,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 25,
+      "rejectionReasons": {
+        "weak-market-relevance": 7,
+        "no-new-articles-in-window": 7,
+        "navigation-or-non-article-link": 10,
+        "duplicate-url": 1
+      },
+      "rejectedItems": [
+        {
+          "title": "09. desember 2026 Harry Potter kemur á HBO Max um jólin",
+          "url": "https://www.siminn.is/frettir/harry-potter-hbo-max",
+          "score": 40,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "siminn"
+          ]
+        },
+        {
+          "title": "10. nóvember 2026 Strand Eldhamars GK – 35 árum eftir eitt mannskæðasta sjóslys síðustu áratuga",
+          "url": "https://www.siminn.is/frettir/eldhamar-35-arum-eftir-eitt-mannskaedasta-sjoslys-sidustu-aratuga",
+          "score": 44,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "siminn"
+          ]
+        },
+        {
+          "title": "08. nóvember 2026 Töfrarnir byrja löngu fyrir jól í Sjónvarpi Símans Premium",
+          "url": "https://www.siminn.is/frettir/tofrarnir-byrja-fyrir-jol",
+          "score": 44,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "siminn"
+          ]
+        },
+        {
+          "title": "05. nóvember 2026 Frá ritsíma til 5G: 120 ára saga Símans",
+          "url": "https://www.siminn.is/frettir/120-ara-saga-simans",
+          "score": 40,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "siminn"
+          ]
+        },
+        {
+          "title": "16. október 2026 Fáðu hárin til að rísa í Sjónvarpi Símans Premium",
+          "url": "https://www.siminn.is/frettir/fadu-harin-til-ad-risa-i-sjonvarpi-simans-premium",
+          "score": 0,
+          "rejectionReason": "no-new-articles-in-window",
+          "matchedKeywords": [
+            "siminn"
+          ]
+        }
+      ],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.096Z"
+      "lastChecked": "2026-12-15T03:41:40.991Z"
     },
     {
       "name": "The Drum",
@@ -444,100 +504,25 @@
       "rejectionReasons": {},
       "rejectedItems": [],
       "errorMessage": "RSS URL responded HTTP 403",
-      "lastChecked": "2026-12-07T20:48:23.097Z"
+      "lastChecked": "2026-12-15T03:41:40.994Z"
     },
     {
-      "name": "Campaign",
-      "url": "https://www.campaignlive.co.uk/rss",
+      "name": "Adweek",
+      "url": "https://www.adweek.com/feed/",
       "type": "rss",
       "market": "Global",
       "focus": "global-marketing",
-      "status": "failed",
-      "httpStatus": 403,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
-      "errorMessage": "RSS URL responded HTTP 403",
-      "lastChecked": "2026-12-07T20:48:23.096Z"
-    },
-    {
-      "name": "Marketing Week",
-      "url": "https://www.marketingweek.com/feed/",
-      "type": "rss",
-      "market": "Global",
-      "focus": "global-marketing",
-      "status": "failed",
-      "httpStatus": 403,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
-      "errorMessage": "RSS URL responded HTTP 403",
-      "lastChecked": "2026-12-07T20:48:23.097Z"
-    },
-    {
-      "name": "Markaðsmál",
-      "url": "https://www.markadsmal.is/",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "icelandic-market",
       "status": "success",
       "httpStatus": 200,
-      "itemsFound": 20,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 20,
+      "itemsFound": 10,
+      "itemsAfterFilter": 6,
+      "itemsRejected": 4,
       "rejectionReasons": {
-        "ai-not-marketing-related": 1,
-        "weak-market-relevance": 2,
-        "duplicate-url": 13,
-        "navigation-or-non-article-link": 4
+        "weak-market-relevance": 4
       },
-      "rejectedItems": [
-        {
-          "title": "HBM Sviss – hbm.ai",
-          "url": "https://hbm.ai/",
-          "score": 54,
-          "rejectionReason": "ai-not-marketing-related",
-          "matchedKeywords": [
-            "ai"
-          ]
-        },
-        {
-          "title": "SKOÐA ALLA ÞJÓNUSTU",
-          "url": "https://markadsmal.is/thjonusta/",
-          "score": 50,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
-        },
-        {
-          "title": "Reglufylgni og upplýsingagjöf",
-          "url": "https://markadsmal.is/contact/",
-          "score": 50,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
-        }
-      ],
-      "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.082Z"
-    },
-    {
-      "name": "VB",
-      "url": "https://vb.is/feed/",
-      "type": "rss",
-      "market": "Icelandic",
-      "focus": "icelandic-market",
-      "status": "failed",
-      "httpStatus": 403,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
       "rejectedItems": [],
-      "errorMessage": "RSS URL responded HTTP 403; attempted HTML fallback https://vb.is/; HTML URL responded HTTP 403",
-      "lastChecked": "2026-12-07T20:48:23.083Z"
+      "errorMessage": "",
+      "lastChecked": "2026-12-15T03:41:40.993Z"
     },
     {
       "name": "Design Week",
@@ -553,7 +538,23 @@
       "rejectionReasons": {},
       "rejectedItems": [],
       "errorMessage": "RSS URL responded HTTP 403",
-      "lastChecked": "2026-12-07T20:48:23.098Z"
+      "lastChecked": "2026-12-15T03:41:40.995Z"
+    },
+    {
+      "name": "Campaign",
+      "url": "https://www.campaignlive.co.uk/rss",
+      "type": "rss",
+      "market": "Global",
+      "focus": "global-marketing",
+      "status": "failed",
+      "httpStatus": 403,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "RSS URL responded HTTP 403",
+      "lastChecked": "2026-12-15T03:41:40.993Z"
     },
     {
       "name": "Creative Review",
@@ -569,7 +570,23 @@
       "rejectionReasons": {},
       "rejectedItems": [],
       "errorMessage": "RSS URL responded HTTP 403",
-      "lastChecked": "2026-12-07T20:48:23.098Z"
+      "lastChecked": "2026-12-15T03:41:40.995Z"
+    },
+    {
+      "name": "Marketing Week",
+      "url": "https://www.marketingweek.com/feed/",
+      "type": "rss",
+      "market": "Global",
+      "focus": "global-marketing",
+      "status": "failed",
+      "httpStatus": 403,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
+      "rejectedItems": [],
+      "errorMessage": "RSS URL responded HTTP 403",
+      "lastChecked": "2026-12-15T03:41:40.993Z"
     },
     {
       "name": "Canva",
@@ -585,7 +602,7 @@
       "rejectionReasons": {},
       "rejectedItems": [],
       "errorMessage": "HTML URL responded HTTP 403",
-      "lastChecked": "2026-12-07T20:48:23.103Z"
+      "lastChecked": "2026-12-15T03:41:40.997Z"
     },
     {
       "name": "Meta",
@@ -596,102 +613,31 @@
       "status": "success",
       "httpStatus": 200,
       "itemsFound": 10,
-      "itemsAfterFilter": 3,
-      "itemsRejected": 7,
+      "itemsAfterFilter": 2,
+      "itemsRejected": 8,
       "rejectionReasons": {
-        "score-below-threshold": 6,
+        "score-below-threshold": 7,
         "ai-not-marketing-related": 1
       },
       "rejectedItems": [],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.104Z"
+      "lastChecked": "2026-12-15T03:41:40.997Z"
     },
     {
-      "name": "Síminn",
-      "url": "https://www.siminn.is/frettir",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "brand",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 25,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 25,
-      "rejectionReasons": {
-        "weak-market-relevance": 6,
-        "no-new-articles-in-window": 8,
-        "navigation-or-non-article-link": 10,
-        "duplicate-url": 1
-      },
-      "rejectedItems": [
-        {
-          "title": "10. nóvember 2026 Strand Eldhamars GK – 35 árum eftir eitt mannskæðasta sjóslys síðustu áratuga",
-          "url": "https://www.siminn.is/frettir/eldhamar-35-arum-eftir-eitt-mannskaedasta-sjoslys-sidustu-aratuga",
-          "score": 40,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "siminn"
-          ]
-        },
-        {
-          "title": "08. nóvember 2026 Töfrarnir byrja löngu fyrir jól í Sjónvarpi Símans Premium",
-          "url": "https://www.siminn.is/frettir/tofrarnir-byrja-fyrir-jol",
-          "score": 40,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "siminn"
-          ]
-        },
-        {
-          "title": "05. nóvember 2026 Frá ritsíma til 5G: 120 ára saga Símans",
-          "url": "https://www.siminn.is/frettir/120-ara-saga-simans",
-          "score": 44,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "siminn"
-          ]
-        },
-        {
-          "title": "16. október 2026 Fáðu hárin til að rísa í Sjónvarpi Símans Premium",
-          "url": "https://www.siminn.is/frettir/fadu-harin-til-ad-risa-i-sjonvarpi-simans-premium",
-          "score": 0,
-          "rejectionReason": "no-new-articles-in-window",
-          "matchedKeywords": [
-            "siminn"
-          ]
-        },
-        {
-          "title": "05. október 2026 Ný Harry Potter væntanleg á HBO Max",
-          "url": "https://www.siminn.is/frettir/harry-potter-hbo-max",
-          "score": 0,
-          "rejectionReason": "no-new-articles-in-window",
-          "matchedKeywords": [
-            "siminn"
-          ]
-        }
-      ],
-      "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.093Z"
-    },
-    {
-      "name": "Marketing Brew",
-      "url": "https://www.marketingbrew.com/feed.xml",
+      "name": "VB",
+      "url": "https://vb.is/feed/",
       "type": "rss",
-      "market": "Global",
-      "focus": "global-marketing",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 40,
-      "itemsAfterFilter": 15,
-      "itemsRejected": 25,
-      "rejectionReasons": {
-        "hiring-not-marketing-or-communications": 1,
-        "blocked-keyword-or-topic": 1,
-        "no-new-articles-in-window": 23
-      },
+      "market": "Icelandic",
+      "focus": "icelandic-market",
+      "status": "failed",
+      "httpStatus": 403,
+      "itemsFound": 0,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 0,
+      "rejectionReasons": {},
       "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.100Z"
+      "errorMessage": "RSS URL responded HTTP 403; attempted HTML fallback https://vb.is/; HTML URL responded HTTP 403",
+      "lastChecked": "2026-12-15T03:41:40.984Z"
     },
     {
       "name": "Nieman Lab",
@@ -702,90 +648,37 @@
       "status": "success",
       "httpStatus": 200,
       "itemsFound": 30,
-      "itemsAfterFilter": 8,
-      "itemsRejected": 22,
+      "itemsAfterFilter": 12,
+      "itemsRejected": 18,
       "rejectionReasons": {
-        "score-below-threshold": 6,
-        "ai-not-marketing-related": 10,
-        "weak-market-relevance": 5,
-        "hiring-not-marketing-or-communications": 1
+        "weak-market-relevance": 7,
+        "blocked-keyword-or-topic": 2,
+        "ai-not-marketing-related": 8,
+        "score-below-threshold": 1
       },
       "rejectedItems": [],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.101Z"
+      "lastChecked": "2026-12-15T03:41:40.996Z"
     },
     {
-      "name": "Kontor",
-      "url": "https://kontor.is/",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "agency",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 11,
-      "itemsAfterFilter": 6,
-      "itemsRejected": 5,
-      "rejectionReasons": {
-        "navigation-or-non-article-link": 5
-      },
-      "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.091Z"
-    },
-    {
-      "name": "Brandingmag",
-      "url": "https://www.brandingmag.com/feed/",
+      "name": "Marketing Brew",
+      "url": "https://www.marketingbrew.com/feed.xml",
       "type": "rss",
       "market": "Global",
-      "focus": "branding-design",
+      "focus": "global-marketing",
       "status": "success",
       "httpStatus": 200,
-      "itemsFound": 20,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 20,
+      "itemsFound": 40,
+      "itemsAfterFilter": 16,
+      "itemsRejected": 24,
       "rejectionReasons": {
-        "no-new-articles-in-window": 20
+        "blocked-keyword-or-topic": 1,
+        "hiring-not-marketing-or-communications": 1,
+        "no-new-articles-in-window": 22
       },
       "rejectedItems": [],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.099Z"
-    },
-    {
-      "name": "Adobe",
-      "url": "https://blog.adobe.com/en/topics/creative-cloud",
-      "type": "html",
-      "market": "Global",
-      "focus": "ai-platform",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 1,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 1,
-      "rejectionReasons": {
-        "weak-market-relevance": 1
-      },
-      "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.102Z"
-    },
-    {
-      "name": "Brandenburg",
-      "url": "https://brandenburg.is/",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "agency",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 79,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 79,
-      "rejectionReasons": {
-        "navigation-or-non-article-link": 53,
-        "duplicate-url": 26
-      },
-      "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.087Z"
+      "lastChecked": "2026-12-15T03:41:40.995Z"
     },
     {
       "name": "Anthropic",
@@ -809,7 +702,276 @@
       },
       "rejectedItems": [],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.102Z"
+      "lastChecked": "2026-12-15T03:41:40.996Z"
+    },
+    {
+      "name": "Brandingmag",
+      "url": "https://www.brandingmag.com/feed/",
+      "type": "rss",
+      "market": "Global",
+      "focus": "branding-design",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 20,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 20,
+      "rejectionReasons": {
+        "no-new-articles-in-window": 20
+      },
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-12-15T03:41:40.995Z"
+    },
+    {
+      "name": "Brandenburg",
+      "url": "https://brandenburg.is/",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "agency",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 79,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 79,
+      "rejectionReasons": {
+        "navigation-or-non-article-link": 53,
+        "duplicate-url": 26
+      },
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-12-15T03:41:40.987Z"
+    },
+    {
+      "name": "Landsbankinn",
+      "url": "https://www.landsbankinn.is/frettir",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "brand",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 61,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 61,
+      "rejectionReasons": {
+        "hiring-not-marketing-or-communications": 1,
+        "weak-market-relevance": 35,
+        "navigation-or-non-article-link": 22,
+        "duplicate-url": 3
+      },
+      "rejectedItems": [
+        {
+          "title": "Ella Gränz ráðin mannauðsstjóri Landsbankans",
+          "url": "https://www.landsbankinn.is/frettir/2026/10/23/ella-granz-radin-mannaudsstjori-landsbankans",
+          "score": 84,
+          "rejectionReason": "hiring-not-marketing-or-communications",
+          "matchedKeywords": [
+            "ráðin",
+            "landsbankinn",
+            "ráðin"
+          ]
+        },
+        {
+          "title": "Erlendir sjóðir frá Goldman Sachs nú í appinu og netbankanum",
+          "url": "https://www.landsbankinn.is/frettir/2026/11/30/erlendir-sjodir-fra-goldman-sachs-nu-i-sjalfsafgreidslu-hja-landsbankanum",
+          "score": 40,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "landsbankinn"
+          ]
+        },
+        {
+          "title": "Aftur opið fyrir umsóknir um séreignarsparnað inn á húsnæðislán",
+          "url": "https://www.landsbankinn.is/frettir/2026/10/13/aftur-opid-fyrir-umsoknir-um-sereignarsparnad-inn-a-husnaedislan",
+          "score": 40,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "landsbankinn"
+          ]
+        },
+        {
+          "title": "Landsbréf skila góðum árangri á fyrri hluta ársins 2026",
+          "url": "https://www.landsbankinn.is/frettir/2026/08/27/landsbref-skila-godum-arangri-a-fyrri-hluta-arsins-2026",
+          "score": 40,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "landsbankinn"
+          ]
+        },
+        {
+          "title": "Uppgjör Landsbankans fyrir fyrstu níu mánuði ársins 2026",
+          "url": "https://www.landsbankinn.is/frettir/2026/10/29/uppgjor-landsbankans-fyrir-fyrstu-niu-manudi-arsins-2026",
+          "score": 44,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "landsbankinn"
+          ]
+        }
+      ],
+      "errorMessage": "",
+      "lastChecked": "2026-12-15T03:41:40.992Z"
+    },
+    {
+      "name": "Adobe",
+      "url": "https://blog.adobe.com/en/topics/creative-cloud",
+      "type": "html",
+      "market": "Global",
+      "focus": "ai-platform",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 1,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 1,
+      "rejectionReasons": {
+        "weak-market-relevance": 1
+      },
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-12-15T03:41:40.997Z"
+    },
+    {
+      "name": "Sýn",
+      "url": "https://syn.is/frettir",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "brand",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 25,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 25,
+      "rejectionReasons": {
+        "weak-market-relevance": 13,
+        "navigation-or-non-article-link": 12
+      },
+      "rejectedItems": [
+        {
+          "title": "Fréttir KKÍ TV - Bylting í útsendingum frá íslenskum körfubolta",
+          "url": "https://syn.is/frettir/kki-tv-bylting-i-utsendingum-fra-islenskum-koerfubolta",
+          "score": 40,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": []
+        },
+        {
+          "title": "Fréttir Yfir 300 beinar útsendingar á SÝN Sport",
+          "url": "https://syn.is/frettir/yfir-300-beinar-utsendingar",
+          "score": 40,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "sýn"
+          ]
+        },
+        {
+          "title": "Sjónvarp Lokatónleikar ICEGUYS í beinni á Sýn",
+          "url": "https://syn.is/frettir/lokatonleikar-iceguys",
+          "score": 40,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "sýn"
+          ]
+        },
+        {
+          "title": "Fréttir Friðrik Dór & SinfoniaNord í beinu streymi",
+          "url": "https://syn.is/frettir/fridrik-dor-og-sinfonianord",
+          "score": 40,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": []
+        },
+        {
+          "title": "Sýn Afkoma annars ársfjórðungs og hálfsársuppgjör 2026",
+          "url": "https://syn.is/frettir/afkoma-annars-arsfjordungs-og-halfsarsuppgjoer-2026",
+          "score": 40,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": [
+            "sýn"
+          ]
+        }
+      ],
+      "errorMessage": "",
+      "lastChecked": "2026-12-15T03:41:40.992Z"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/blog/rss.xml",
+      "type": "rss",
+      "market": "Global",
+      "focus": "ai-platform",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 1466,
+      "itemsAfterFilter": 9,
+      "itemsRejected": 1457,
+      "rejectionReasons": {
+        "ai-not-marketing-related": 17,
+        "score-below-threshold": 5,
+        "weak-market-relevance": 2,
+        "no-new-articles-in-window": 1433
+      },
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-12-15T03:41:40.996Z"
+    },
+    {
+      "name": "Kontor",
+      "url": "https://kontor.is/",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "agency",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 11,
+      "itemsAfterFilter": 6,
+      "itemsRejected": 5,
+      "rejectionReasons": {
+        "navigation-or-non-article-link": 5
+      },
+      "rejectedItems": [],
+      "errorMessage": "",
+      "lastChecked": "2026-12-15T03:41:40.989Z"
+    },
+    {
+      "name": "Markaðsmál",
+      "url": "https://www.markadsmal.is/",
+      "type": "html",
+      "market": "Icelandic",
+      "focus": "icelandic-market",
+      "status": "success",
+      "httpStatus": 200,
+      "itemsFound": 19,
+      "itemsAfterFilter": 0,
+      "itemsRejected": 19,
+      "rejectionReasons": {
+        "ai-not-marketing-related": 1,
+        "weak-market-relevance": 2,
+        "duplicate-url": 11,
+        "navigation-or-non-article-link": 5
+      },
+      "rejectedItems": [
+        {
+          "title": "HBM Sviss – hbm.ai",
+          "url": "https://hbm.ai/",
+          "score": 50,
+          "rejectionReason": "ai-not-marketing-related",
+          "matchedKeywords": [
+            "ai"
+          ]
+        },
+        {
+          "title": "SKOÐA ALLA ÞJÓNUSTU",
+          "url": "https://markadsmal.is/thjonusta/",
+          "score": 50,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": []
+        },
+        {
+          "title": "Reglufylgni og upplýsingagjöf",
+          "url": "https://markadsmal.is/contact/",
+          "score": 50,
+          "rejectionReason": "weak-market-relevance",
+          "matchedKeywords": []
+        }
+      ],
+      "errorMessage": "",
+      "lastChecked": "2026-12-15T03:41:40.983Z"
     },
     {
       "name": "Google News - íslenskar auglýsingastofur",
@@ -819,24 +981,13 @@
       "focus": "agency-search",
       "status": "success",
       "httpStatus": 200,
-      "itemsFound": 76,
+      "itemsFound": 77,
       "itemsAfterFilter": 1,
-      "itemsRejected": 75,
+      "itemsRejected": 76,
       "rejectionReasons": {
-        "no-new-articles-in-window": 75
+        "no-new-articles-in-window": 76
       },
       "rejectedItems": [
-        {
-          "title": "Man arrested in 1994 cold case stabbing death - cbs8.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2pGSHMybGMzN2VYbUdrUnRNbXc2Um5SRFB0YXE3QnB4WE0wZVdVLUlLR3RSaU5FZVVhdTlOZWhzdHZyX000Tm0zS1B6Uld6X0kwZHZoXzhJbXBTbmFiTDJsRkhGWTI4SnJRcHh2WFpyRWJuRFRhQ2MyN1E0OGotWUhhcHFvamJTbFNDcnRYSHl0Q2FLU09NQkhBcXlaM1JUX2luYTNBdFRUY1NWdkI5eTFjOU5NXzlkcU5XT1ltTXJORmtyUFFmZU51UQ?oc=5",
-          "score": 0,
-          "rejectionReason": "no-new-articles-in-window",
-          "matchedKeywords": [
-            "case",
-            "case",
-            "case"
-          ]
-        },
         {
           "title": "Meet Michigan's governor candidates in 2026 election: Donna Brandenburg - Michigan Public",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3c2alVxRXJ6RlVhdGRDX19HdTBpSl9DYXlrajNPTWRST1NZczZUOHhOV0c4UnJXeGRkeFFtVG5KVm1uaHc5TXFsc2JoZmlsYVpEbGxpdmc4ZThCSmxsRlhmTkJBZUNpNlc5dlBvX1c3VFJDZm45aDhwdExKbnBVTGJIU3AxWG02Q3R0RndxYVowcGIwOUxmMHNIMjd6UXRGeUJCbzc0OEJScno1WTVkVnNycDc0N3hTTkVhOHg0OFlpdDlNQThzOFNHbw?oc=5",
@@ -867,8 +1018,17 @@
           ]
         },
         {
-          "title": "AfD Wins Historic First Mayoral Election in Brandenburg - Hungarian Conservative",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX2VBaWl6UWVoRjBuR3oxazB4ZTlvV3VjVTdqMGlqOFl0RElvV3AwaWo2UzI4UVY2Ri1GZEloUVQyWVdDTGNkR05NSHIxeTFHbW04VmlKWG8zWWo5SUZMQkpuSVpqUmtOUjlMV19UMFMtd1NCdWxxM2JEaVRnNGdQQ194akNEWHZmTWpjeUYwQUpJVnpiYmtyRXlLNktXR2dUMjVXU1Q5U1kxclY3X3RvSGhoUHc?oc=5",
+          "title": "SGP rally at Brandenburg Gate: Stop the war in Ukraine! Freedom for Bogdan Syrotiuk! - World Socialist Web Site",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fUm5uZDVBRl9vU05CUFFxcGxZOGlHWnJjal92SndDV3hMOVBxUHd3TExicm1yS3NtaVVpN2V3REpuQ3BYWURJdlM0c0VfYmhRT1Z0Z2ZhalhFemhKRWM0Mzl2VW95Z20x?oc=5",
+          "score": 0,
+          "rejectionReason": "no-new-articles-in-window",
+          "matchedKeywords": [
+            "brandenburg"
+          ]
+        },
+        {
+          "title": "Lisa (13) Found Dead in Brandenburg: Suspect and Calls for Help—What We Know - blue News",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaGNGeHBubkFQQk5PUmNtbjNVUkRBNm9lbzVMMS1mT3Z2OWh1cWlzMlJBSlpzYUthNmNRd1FTdHV5em5KcnhVeFZxY1JQQ0hZOGRfczd5czBXWXRzYXB2ZEs2d2xySFBLTFd0NDU2RVM4TnVjM21lQ1ZRbDFuc28wVlhQdU5OSU83VjRjZXpuRXpsVDdweDNxaEtVVnpSSFB0MjQ3LUZMUjNNeHU4VUtZNzdUSC0?oc=5",
           "score": 0,
           "rejectionReason": "no-new-articles-in-window",
           "matchedKeywords": [
@@ -877,7 +1037,7 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.091Z"
+      "lastChecked": "2026-12-15T03:41:40.990Z"
     },
     {
       "name": "Google",
@@ -888,16 +1048,16 @@
       "status": "success",
       "httpStatus": 200,
       "itemsFound": 20,
-      "itemsAfterFilter": 1,
-      "itemsRejected": 19,
+      "itemsAfterFilter": 2,
+      "itemsRejected": 18,
       "rejectionReasons": {
-        "ai-not-marketing-related": 2,
-        "score-below-threshold": 4,
-        "no-new-articles-in-window": 13
+        "score-below-threshold": 6,
+        "ai-not-marketing-related": 4,
+        "no-new-articles-in-window": 8
       },
       "rejectedItems": [],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.103Z"
+      "lastChecked": "2026-12-15T03:41:40.997Z"
     },
     {
       "name": "Íslandsstofa",
@@ -930,7 +1090,7 @@
         {
           "title": "Green by Iceland",
           "url": "https://www.islandsstofa.is/verkefni-green-by-iceland",
-          "score": 44,
+          "score": 40,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
             "verkefni",
@@ -971,158 +1131,7 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.095Z"
-    },
-    {
-      "name": "Sýn",
-      "url": "https://syn.is/frettir",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "brand",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 25,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 25,
-      "rejectionReasons": {
-        "weak-market-relevance": 13,
-        "navigation-or-non-article-link": 12
-      },
-      "rejectedItems": [
-        {
-          "title": "Fréttir KKÍ TV - Bylting í útsendingum frá íslenskum körfubolta",
-          "url": "https://syn.is/frettir/kki-tv-bylting-i-utsendingum-fra-islenskum-koerfubolta",
-          "score": 40,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
-        },
-        {
-          "title": "Fréttir Yfir 300 beinar útsendingar á SÝN Sport",
-          "url": "https://syn.is/frettir/yfir-300-beinar-utsendingar",
-          "score": 44,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "sýn"
-          ]
-        },
-        {
-          "title": "Fréttir Friðrik Dór & SinfoniaNord í beinu streymi",
-          "url": "https://syn.is/frettir/fridrik-dor-og-sinfonianord",
-          "score": 44,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": []
-        },
-        {
-          "title": "Sýn Afkoma annars ársfjórðungs og hálfsársuppgjör 2026",
-          "url": "https://syn.is/frettir/afkoma-annars-arsfjordungs-og-halfsarsuppgjoer-2026",
-          "score": 40,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "sýn"
-          ]
-        },
-        {
-          "title": "Sýn Fjárfestafundur 27. febrúar kl. 08:30",
-          "url": "https://syn.is/frettir/fjarfestafundur-27-februar-kl-08-30",
-          "score": 44,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "sýn"
-          ]
-        }
-      ],
-      "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.095Z"
-    },
-    {
-      "name": "Landsbankinn",
-      "url": "https://www.landsbankinn.is/frettir",
-      "type": "html",
-      "market": "Icelandic",
-      "focus": "brand",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 61,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 61,
-      "rejectionReasons": {
-        "hiring-not-marketing-or-communications": 1,
-        "weak-market-relevance": 35,
-        "navigation-or-non-article-link": 22,
-        "duplicate-url": 3
-      },
-      "rejectedItems": [
-        {
-          "title": "Ella Gränz ráðin mannauðsstjóri Landsbankans",
-          "url": "https://www.landsbankinn.is/frettir/2026/10/23/ella-granz-radin-mannaudsstjori-landsbankans",
-          "score": 80,
-          "rejectionReason": "hiring-not-marketing-or-communications",
-          "matchedKeywords": [
-            "ráðin",
-            "landsbankinn",
-            "ráðin"
-          ]
-        },
-        {
-          "title": "Erlendir sjóðir frá Goldman Sachs nú í appinu og netabankum",
-          "url": "https://www.landsbankinn.is/frettir/2026/11/30/erlendir-sjodir-fra-goldman-sachs-nu-i-sjalfsafgreidslu-hja-landsbankanum",
-          "score": 40,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "landsbankinn"
-          ]
-        },
-        {
-          "title": "Landsbankinn 140 ára og TM 70 ára – komdu í afmælisveislu!",
-          "url": "https://www.landsbankinn.is/frettir/2026/08/18/landsbankinn-140-ara-og-tm-70-ara",
-          "score": 40,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "landsbankinn"
-          ]
-        },
-        {
-          "title": "Aftur opið fyrir umsóknir um séreignarsparnað inn á húsnæðislán",
-          "url": "https://www.landsbankinn.is/frettir/2026/10/13/aftur-opid-fyrir-umsoknir-um-sereignarsparnad-inn-a-husnaedislan",
-          "score": 40,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "landsbankinn"
-          ]
-        },
-        {
-          "title": "Landsbréf skila góðum árangri á fyrri hluta ársins 2026",
-          "url": "https://www.landsbankinn.is/frettir/2026/08/27/landsbref-skila-godum-arangri-a-fyrri-hluta-arsins-2026",
-          "score": 40,
-          "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "landsbankinn"
-          ]
-        }
-      ],
-      "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.094Z"
-    },
-    {
-      "name": "OpenAI",
-      "url": "https://openai.com/blog/rss.xml",
-      "type": "rss",
-      "market": "Global",
-      "focus": "ai-platform",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 1447,
-      "itemsAfterFilter": 8,
-      "itemsRejected": 1439,
-      "rejectionReasons": {
-        "ai-not-marketing-related": 8,
-        "score-below-threshold": 4,
-        "weak-market-relevance": 3,
-        "no-new-articles-in-window": 1424
-      },
-      "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.101Z"
+      "lastChecked": "2026-12-15T03:41:40.992Z"
     },
     {
       "name": "Arion banki",
@@ -1133,10 +1142,10 @@
       "status": "success",
       "httpStatus": 200,
       "itemsFound": 21,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 21,
+      "itemsAfterFilter": 1,
+      "itemsRejected": 20,
       "rejectionReasons": {
-        "weak-market-relevance": 12,
+        "weak-market-relevance": 11,
         "navigation-or-non-article-link": 9
       },
       "rejectedItems": [
@@ -1150,13 +1159,11 @@
           ]
         },
         {
-          "title": "Arion banki styrkir Reykjalund um þrjár milljónir króna",
-          "url": "https://www.arionbanki.is/frettir/arion-banki-styrkir-reykjalund-um-thrjar-milljonir-krona",
-          "score": 44,
+          "title": "Hluti kortagreiðslna í nóvember skiluðu sér seint",
+          "url": "https://www.arionbanki.is/frettir/hluti-kortagreidslna-i-november-skiludu-ser-seint",
+          "score": 40,
           "rejectionReason": "weak-market-relevance",
-          "matchedKeywords": [
-            "arion"
-          ]
+          "matchedKeywords": []
         },
         {
           "title": "Arion banki verðlaunar nemendur við HÍ",
@@ -1170,15 +1177,15 @@
         {
           "title": "Arion banki ráðgjafi við sölu Fjarðarkaupa",
           "url": "https://www.arionbanki.is/frettir/arion-banki-radgjafi-vid-soelu-fjardarkaupa",
-          "score": 44,
+          "score": 40,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
             "arion"
           ]
         },
         {
-          "title": "Arion banki og Kardio í samstarf",
-          "url": "https://www.arionbanki.is/frettir/arion-banki-og-kardio-i-samstarf",
+          "title": "Úrslit í Fjárfestingarkeppni Arion 2026",
+          "url": "https://www.arionbanki.is/frettir/urslit-i-fjarfestingarkeppni-arion-2026",
           "score": 40,
           "rejectionReason": "weak-market-relevance",
           "matchedKeywords": [
@@ -1187,23 +1194,7 @@
         }
       ],
       "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.094Z"
-    },
-    {
-      "name": "Vísir Viðskipti",
-      "url": "https://www.visir.is/rss/section/vidskipti",
-      "type": "rss",
-      "market": "Icelandic",
-      "focus": "icelandic-market",
-      "status": "success",
-      "httpStatus": 200,
-      "itemsFound": 0,
-      "itemsAfterFilter": 0,
-      "itemsRejected": 0,
-      "rejectionReasons": {},
-      "rejectedItems": [],
-      "errorMessage": "",
-      "lastChecked": "2026-12-07T20:48:23.086Z"
+      "lastChecked": "2026-12-15T03:41:40.991Z"
     }
   ]
 }
