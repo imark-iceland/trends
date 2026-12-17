@@ -1,17 +1,57 @@
 {
   "weekId": "2026-W51",
-  "publishedAt": "2026-12-14",
+  "publishedAt": "2026-12-17",
   "editor": "IMARK ritstjorn",
   "items": [
     {
-      "title": "ESB: Meta brást í baráttunni við svikaauglýsingar",
-      "category": "AI, reglur og gagnsæi",
-      "source": "Help Net Security",
-      "link": "https://helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa",
-      "date": "2026-12-03",
-      "iceland": true,
-      "summary": "Framkvæmdastjórn ESB telur í bráðabirgðaniðurstöðum að Meta hafi brotið gegn stafrænu þjónustulögunum (DSA) með því að ná ekki nægilega vel utan um svikaauglýsingar á Facebook og Instagram. Þar á meðal eru auglýsingar með gervigreindarmyndum af þekktu fólki. Verði niðurstaðan staðfest getur sektin numið allt að 6% af árlegri heimstekjum Meta, en Meta mótmælir niðurstöðunni.",
-      "whyItMatters": "DSA gildir einnig á Íslandi í gegnum EES, og traust á samfélagsmiðlaauglýsingum skiptir íslensk vörumerki máli. Gott er að fara yfir hvar auglýsingar birtast og hvernig vörumerkið ver sig gegn eftirlíkingum."
+      "title": "Fjölmiðlar byrja að selja vörumerkjum sýnileika í AI-svörum",
+      "category": "AI, fjölmiðlar og markaðstækni",
+      "source": "Business Insider",
+      "link": "https://www.businessinsider.com/publishers-repitch-branded-content-ai-visibility-tool-2026-12",
+      "date": "2026-12-16",
+      "iceland": false,
+      "summary": "Fjölmiðlafyrirtæki eru farin að þróa nýjar tekjuleiðir þar sem kostað efni er meðal annars notað til að bæta sýnileika og nákvæmni upplýsinga um vörumerki í svörum gervigreindar. People Inc. hefur kynnt Imprint og Future hefur þróað FutureOptic. Samkvæmt Future skilaði síðarnefnda lausnin 11 milljónum punda í tekjur á fjárhagsárinu 2026. Í dæmi frá Samsung voru skráðar meira en 20.000 tilvitnanir í efnið frá AI-kerfum.",
+      "whyItMatters": "Þetta gæti orðið ný þjónusta fjölmiðla og markaðsstofa. Fyrirtæki þurfa að huga að því hvaða upplýsingar gervigreind finnur um þau, hvaðan þær koma og hvort þær séu réttar. Árangur í AI-leit verður þó að byggja á trausti og gagnsæi, ekki aðeins kaupum á efni."
+    },
+    {
+      "title": "Coca-Cola og Mercedes-Benz sameina krafta sína í jólaherferð",
+      "category": "Vörumerkjasamstarf og herferðir",
+      "source": "Marketing Dive",
+      "link": "https://www.marketingdive.com/news/coke-mercedes-benz-take-santa-out-for-a-spin-in-holiday-ad-collaboration/886008/",
+      "date": "2026-12-16",
+      "iceland": false,
+      "summary": "Coca-Cola og Mercedes-Benz hafa tekið höndum saman um jólaherferðina \"Holiday Cheers\" þar sem jólasveinninn fær sér Coca-Cola eftir akstur á nýrri CLA-bifreið Mercedes-Benz. Bæði fyrirtækin fagna 140 ára afmæli og tengja saman sögu vörumerkjanna, jólahefðir og nýjar vörur.",
+      "whyItMatters": "Áhugavert dæmi um samstarf tveggja ólíkra vörumerkja sem eiga sameiginlegt tilefni og sterka sögu. Fyrir minni fyrirtæki sýnir þetta hvernig samstarf getur skapað nýjan vettvang fyrir athygli og miðlun án þess að öll herferðin þurfi að hvíla á einu vörumerki."
+    },
+    {
+      "title": "Netflix nýtir Kieran Culkin til að endurskilgreina jólamyndina",
+      "category": "Afþreying, efnisstefna og vörumerki",
+      "source": "Marketing Dive",
+      "link": "https://www.marketingdive.com/news/netflix-taps-kieran-culkin-to-redefine-what-counts-as-a-holiday-film/877185/",
+      "date": "2026-12-15",
+      "iceland": false,
+      "summary": "Netflix hefur kynnt jólaherferð með leikaranum Kieran Culkin þar sem áhorfendur eru hvattir til að hugsa út fyrir hefðbundnar jólamyndir. Herferðin tengir saman efnisframboð streymisveitunnar, samfélagsmiðla, sérstakt efnisyfirlit og viðburði í New York. Meðal þeirra sem koma að samfélagsmiðlahlutanum eru Cardi B, Romy Mars og Julia Fox.",
+      "whyItMatters": "Dæmi um hvernig vörumerki getur skapað athygli með nýju sjónarhorni á það sem það selur nú þegar. Netflix er ekki aðeins að kynna einstaka myndir, heldur reyna að breyta því hvernig fólk hugsar um efnisflokka og áhorfstilefni."
+    },
+    {
+      "title": "Dove Men snýr aftur á Super Bowl með nýja vörumerkjaásýnd",
+      "category": "Vörumerkjauppbygging og herferðir",
+      "source": "Marketing Dive",
+      "link": "https://www.marketingdive.com/news/dove-men-sets-super-bowl-return-as-it-mounts-brand-refresh/876941/",
+      "date": "2026-12-10",
+      "iceland": false,
+      "summary": "Dove Men hyggst auglýsa á Super Bowl í fyrsta sinn í tólf ár samhliða endurnýjun vörumerkisins. Ný 30 sekúndna auglýsing frá BBDO mun nýta húmor til að beina athygli að því að karlar sinna gjarnan áhugamálum sínum af mikilli alúð en hugsa síður um húðumhirðu. Endurnýjunin felur einnig í sér breytt útlit, endurbættar vörur og nýjungar.",
+      "whyItMatters": "Gott dæmi um að endurnýjun vörumerkis er meira en breyting á umbúðum. Skýr neytendainnsýn, ný vara og viðeigandi skapandi hugmynd þurfa að styðja hvert annað. Þótt Super Bowl sé mjög kostnaðarsamur miðill er þessi hugsun vel yfirfæranleg á minni markaði."
+    },
+    {
+      "title": "Nýtt markaðshlutverk verður til í kringum kaupferli gervigreindar",
+      "category": "AI, kauphegðun og markaðsstjórnun",
+      "source": "Business Insider",
+      "link": "https://www.businessinsider.com/agentic-commerce-emerging-hottest-new-marketing-role-2026-12",
+      "date": "2026-12-09",
+      "iceland": false,
+      "summary": "Stór neytendavörufyrirtæki eru farin að skilgreina sérstaka ábyrgð á svokölluðum agentic commerce, þar sem gervigreind getur aðstoðað neytendur við vöruval og kaup. Arla Foods hefur meðal annars skilgreint hlutverk alþjóðlegs stjórnanda á þessu sviði. Mondelēz og Ulta Beauty vinna einnig markvisst að því að styrkja getu sína til að mæta AI-drifnum kaupferlum.",
+      "whyItMatters": "Fyrirtæki þurfa að spyrja hvort vörur þeirra finnist, hvort upplýsingar um þær séu skiljanlegar fyrir AI-kerfi og hvort þær verði fyrir valinu þegar neytendur nota AI við kaupákvarðanir. Þetta verður sífellt mikilvægara fyrir netverslanir, matvörufyrirtæki og þjónustuaðila."
     },
     {
       "title": "WPP Media spáir 11% vexti auglýsingamarkaðar 2026",
@@ -22,6 +62,36 @@
       "iceland": false,
       "summary": "WPP Media hefur hækkað spá sína um vöxt auglýsingamarkaðar í heiminum árið 2026 í 11% og spáir 8,5% vexti 2027. Samfélagsmiðlar eru taldir ná um 454 milljörðum dala og streymissjónvarp vex um 16,5%. Samkvæmt fréttum er því spáð að vöxtur samfélagsmiðla hægi á sér frá 2027 vegna aukins regluþrýstings.",
       "whyItMatters": "Fjármagn heldur áfram að færast yfir á samfélagsmiðla, streymi og smásölumiðla. Íslenskt markaðsfólk getur notað þetta til að rýna í eigin fjárfestingarmix fyrir næsta ár."
+    },
+    {
+      "title": "Pentaleap eykur auglýsingatekjur án þess að fjölga auglýsingaplássum",
+      "category": "Retail media, birtingar og árangur",
+      "source": "The Drum",
+      "link": "https://www.thedrum.com/news/inside-pentaleap-s-award-winning-approach-to-retail-media-growth",
+      "date": "2026-12-07",
+      "iceland": false,
+      "summary": "The Drum fjallar um verðlaunaverkefni Pentaleap fyrir bandarískt stórverslunarfyrirtæki. Með því að breyta hvernig auglýsendur buðu í fyrirliggjandi auglýsingapláss og hvernig kostaðar vörur birtust við hlið almennra leitarniðurstaðna náðist 23% aukning í auglýsingatekjum eftir útvíkkun verkefnisins. Fjöldi auglýsingaplássa var óbreyttur.",
+      "whyItMatters": "Mjög áhugavert fyrir birtingafólk og íslenska smásölu. Auknar tekjur eða betri árangur krefjast ekki alltaf fleiri auglýsinga. Betri uppbygging, staðsetning, kaupferli og nýting fyrirliggjandi birtinga geta skilað verulegu virði."
+    },
+    {
+      "title": "Icelandair segir alþjóðlega herferð hafa sparað hundruð milljóna",
+      "category": "Íslensk herferð, almannatengsl og árangur",
+      "source": "Morgunblaðið",
+      "link": "https://www.mbl.is/vidskipti/frettir/2026/12/06/herferd_sparadi_hundrud_milljona/",
+      "date": "2026-12-06",
+      "iceland": true,
+      "summary": "Í viðtali við Morgunblaðið segir Gísli S. Brynjólfsson, markaðsstjóri Icelandair, að herferðin \"Raunverulega óraunverulegt\" hafi náð til um 400 milljóna manna og sparað félaginu hundruð milljóna króna í markaðssetningu. Herferðin byggir á þeirri hugmynd að íslenskt landslag sé svo stórbrotið að fólk eigi erfitt með að trúa því að myndir af því séu raunverulegar. Hún hlaut meðal annars Global SABRE-verðlaun árið 2026.",
+      "whyItMatters": "Sterkt íslenskt dæmi um hvernig einföld, skapandi hugmynd getur skapað alþjóðlega athygli og stutt við viðskiptalegan árangur. Þetta er sérstaklega gagnlegt fyrir íslensk fyrirtæki sem keppa á erlendum mörkuðum og þurfa að nýta markaðsfé sitt vel."
+    },
+    {
+      "title": "ESB: Meta brást í baráttunni við svikaauglýsingar",
+      "category": "AI, reglur og gagnsæi",
+      "source": "Help Net Security",
+      "link": "https://helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa",
+      "date": "2026-12-03",
+      "iceland": false,
+      "summary": "Framkvæmdastjórn ESB telur í bráðabirgðaniðurstöðum að Meta hafi brotið gegn stafrænu þjónustulögunum (DSA) með því að ná ekki nægilega vel utan um svikaauglýsingar á Facebook og Instagram. Þar á meðal eru auglýsingar með gervigreindarmyndum af þekktu fólki. Verði niðurstaðan staðfest getur sektin numið allt að 6% af árlegri heimstekjum Meta, en Meta mótmælir niðurstöðunni.",
+      "whyItMatters": "DSA gildir einnig á Íslandi í gegnum EES, og traust á samfélagsmiðlaauglýsingum skiptir íslensk vörumerki máli. Gott er að fara yfir hvar auglýsingar birtast og hvernig vörumerkið ver sig gegn eftirlíkingum."
     },
     {
       "title": "Cyber Week 2026: fjórðungur sölu tengdur gervigreind",
