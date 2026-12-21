@@ -1,20 +1,20 @@
-# IMARK vaktin — samfélagsmiðlaefni 2026-12-14
+# IMARK vaktin — samfélagsmiðlaefni 2026-12-21
 
 ## Story 1
-**🛒 Fjórðungur Cyber Week sölunnar tengdur gervigreind**
+**🎬 Efnishöfundar: 50 milljarða dala vanmat**
 
-Fimmti hver kaupandi byrjaði innkaupin með gervigreind, samkvæmt Salesforce. Skýrar vöruupplýsingar skipta því meira máli en áður. Er netverslunin ykkar tilbúin?
+Comscore áætlar að auglýsendur hafi vanmetið efnishöfunda um 50 milljarða dala miðað við sjónvarp. Mæling og samræmd innkaup eru enn hindrunin. Hvernig mælið þið árangur áhrifavalda?
 
 ---
 
 ## Story 2
-**⚠️ ESB gagnrýnir Meta fyrir svikaauglýsingar**
+**👑 Bestu herferðir ársins hlustuðu á neytendur**
 
-Framkvæmdastjórnin telur að Meta hafi ekki gert nóg gegn svikaauglýsingum á Facebook og Instagram. Traust á auglýsingum er undir. Hvernig verjið þið vörumerkið ykkar?
+Coach, Burger King og Coca-Cola eiga það sameiginlegt að byggja til langs tíma. Ekki elta athygli í dag — byggið vettvang til framtíðar. Hvaða vörumerki heillaði ykkur 2026?
 
 ---
 
 ## Story 3
-**📈 Auglýsingamarkaðurinn vex um 11%**
+**📊 Nielsen skiptist í fjórar einingar**
 
-WPP Media spáir 11% vexti 2026 og 8,5% árið 2027. Fjármagnið fer til samfélagsmiðla, streymis og smásölumiðla. Hvernig lítur ykkar miðlamix út?
+Mælingaheimurinn tekur breytingum og Google undirbýr auglýsingar í Gemini. Eruð þið tilbúin fyrir auglýsingar í AI-viðmótum?

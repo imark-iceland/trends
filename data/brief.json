@@ -1,8 +1,38 @@
 {
-  "weekId": "2026-W51",
-  "publishedAt": "2026-12-17",
+  "weekId": "2026-W52",
+  "publishedAt": "2026-12-21",
   "editor": "IMARK ritstjorn",
   "items": [
+    {
+      "title": "Auglýsendur vanmátu virði efnishöfunda um 50 milljarða dala",
+      "category": "Samfélagsmiðlar",
+      "source": "Marketing Dive",
+      "link": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
+      "date": "2026-12-03",
+      "iceland": false,
+      "summary": "Greining Comscore áætlar að 11,6 milljarðar dala sem varið var í auglýsingar hjá efnishöfundum árið 2026 hefðu kostað 61,6 milljarða á línulegu sjónvarpi fyrir sama sýnileika. Meðal CPM hjá efnishöfundum er um 7,5 dalir á móti um 30 dölum í sjónvarpi, og efni efnishöfunda situr betur eftir hjá áhorfendum. Talan er áætlun úr fjölmiðlaáætlun, ekki tapað fé, og Digiday bendir á að skortur á samræmdum innkaupum haldi líka aftur af vextinum.",
+      "whyItMatters": "Íslensk fyrirtæki sem færa fé frá sjónvarpi til áhrifavalda þurfa að geta mælt og borið saman árangur með sama mælikvarða. Gögn um endurminni og kostnað á hverja þúsund birtingar styrkja rökin í áætlanagerð."
+    },
+    {
+      "title": "Nielsen skiptist í fjórar einingar og Google undirbýr auglýsingar í Gemini",
+      "category": "Auglýsingamarkaður",
+      "source": "AdExchanger",
+      "link": "https://www.adexchanger.com/daily-news-roundup/tuesday-08122026/",
+      "date": "2026-12-08",
+      "iceland": false,
+      "summary": "Nielsen stofnar nýtt móðurfélag, Nielsen Co., með fjórum deildum, þar á meðal mælingum á áhorfi og auglýsingum, DV (áður DoubleVerify) og Gracenote. Breytingin kemur um viku eftir að kaupum á DoubleVerify lauk. Samhliða er greint frá því að Google ráði fólk til að koma auglýsingum inn í Gemini-appið, þótt fyrirtækið hafi sagst ekki flýta sér.",
+      "whyItMatters": "Mælingar og AI-leit eru að breytast hratt. Íslenskir auglýsendur ættu að fylgjast með því hvort auglýsingar í AI-viðmótum verða hluti af miðlaáætlun og hvernig árangur þar verður mældur."
+    },
+    {
+      "title": "Bestu herferðir ársins 2026 byggja á hlustun og langtímahugsun",
+      "category": "Vorumerkjabygging",
+      "source": "Marketing Dive",
+      "link": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
+      "date": "2026-12-05",
+      "iceland": false,
+      "summary": "Marketing Dive velur bestu herferðir ársins og segir sigurvegara hafa fjárfest í langtímavettvöngum frekar en skammtímaathygli. Coach er nefnt besti Gen Z-markaðsaðilinn, Burger King færir kórónuna til viðskiptavina og Coca-Cola endurgerir sígilt lag frá 1971.",
+      "whyItMatters": "Árangursríkar herferðir byggja á stöðugum vörumerkjaramma sem hægt er að þróa árum saman. Það á einnig við um íslensk vörumerki með takmarkað fjármagn."
+    },
     {
       "title": "Fjölmiðlar byrja að selja vörumerkjum sýnileika í AI-svörum",
       "category": "AI, fjölmiðlar og markaðstækni",
